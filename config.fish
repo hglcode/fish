@@ -13,3 +13,7 @@ end
 
 zoxide init fish | source
 atuin init fish | source
+
+function reset_cursor_shape --on-event fish_postexec
+    printf '\e[0 q'
+end
